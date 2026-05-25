@@ -4,6 +4,12 @@
 
 A portable local skill that turns a public brand URL into a source-aware `DESIGN.md`, extracting visual evidence into design tokens, component guidance, usage boundaries, and optional responsive demo verification.
 
+## Try it online
+
+[![Try brand-to-design-md on Socialistic](https://socialistic.ai/api/embed/brand-to-design-md-skill-961624)](https://socialistic.ai/zh/skill/brand-to-design-md-skill-961624?utm_source=github&utm_medium=readme&utm_campaign=20260524-x-claude-skill-builders&utm_content=badge)
+
+Paste a public brand URL to generate a `DESIGN.md` without installing the skill locally.
+
 ## What it does
 
 - Gathers public brand evidence from official pages, press kits, CSS, SVGs, images, and design case studies.
